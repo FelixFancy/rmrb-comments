@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>评论精选 · 高中生阅读版</title>
+    <link>https://FelixFancy.github.io/rmrb-comments/</link>
+    <description>每周一，给高中生精选《人民日报》评论文章，附立意角度与金句摘录。</description>
+    <language>zh-CN</language>
+    <item>
+      <title>第 02 期：7 篇值得高中生精读的评论</title>
+      <link>https://FelixFancy.github.io/rmrb-comments/issue-02.html</link>
+      <guid isPermaLink="true">https://FelixFancy.github.io/rmrb-comments/issue-02.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期精选 2026 年 12 月 17 日至 22 日《人民日报》的 7 篇评论文章。从「幸福者退让」的同龄人焦虑，到冬灌冬藏里的厚积薄发，再到干部体验送外卖、城市美育与科技向善，每一篇都贴近现实，也贴近高中生的思考与写作。</description>
+    </item>
+    <item>
+      <title>第 01 期：7 篇值得高中生精读的评论</title>
+      <link>https://FelixFancy.github.io/rmrb-comments/issue-01.html</link>
+      <guid isPermaLink="true">https://FelixFancy.github.io/rmrb-comments/issue-01.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本周起，我们每周一为你精选《人民日报》近期的评论文章，按高中生阅读与备考的需要重新编排：保留全文、标注作者与出处，并在每篇末尾附上「立意角度」——这篇文章为什么值得读、可以用在哪里。</description>
+    </item>
+  </channel>
+</rss>
