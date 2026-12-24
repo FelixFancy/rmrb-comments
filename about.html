@@ -11,6 +11,12 @@
 <meta property="og:description" content="关于本站：每周一，给高中生精选《人民日报》评论文章。">
 <meta property="og:image" content="https://FelixFancy.github.io/rmrb-comments/assets/cover-02.png">
 <meta property="og:url" content="https://FelixFancy.github.io/rmrb-comments/">
+<meta name="theme-color" content="#B21B1B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="评论精选">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="评论精选 · 高中生阅读版" href="rss.xml">
@@ -57,8 +63,24 @@
       <a href="index.html#archive">往期</a>
       <a href="about.html">关于</a>
       <a href="rss.xml">RSS 订阅</a>
+      <a href="javascript:void(0)" onclick="installApp()">安装到桌面</a>
     </div>
   </div>
 </footer>
+<script>
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', function(e) {
+  e.preventDefault(); deferredPrompt = e;
+});
+function installApp() {
+  if (deferredPrompt) {
+    deferredPrompt.prompt(); deferredPrompt = null; return;
+  }
+  alert('把本页装到手机桌面：\n• iPhone（Safari）：点底部分享按钮 →「添加到主屏幕」\n• 安卓（Chrome / 夸克等）：点右上角菜单 →「添加到主屏幕 / 安装应用」');
+}
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(function(){});
+}
+</script>
 </body>
 </html>

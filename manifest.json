@@ -1,0 +1,16 @@
+{
+  "name": "人民日报评论精选 · 高中生阅读版",
+  "short_name": "评论精选",
+  "description": "每天一篇《人民日报》评论精读，保留全文、附立意角度与金句摘录，供高中生积累作文素材。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F2",
+  "theme_color": "#B21B1B",
+  "lang": "zh-CN",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
